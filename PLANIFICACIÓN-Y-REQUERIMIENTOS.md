@@ -118,7 +118,19 @@ _Estos datos se pueden exportar a EXCEL_
 
 _Este reporte debe quedar diario en los cuadres de caja y acumulado al mes_
 
+**Quién puede ingresar a VENTAS POR VENDEDOR?**
+* Super admin
 
+**FR10: CUADRE DE CAJA**
+* Total día.
+* Total ventas.
+* Total efectivo (Efectivo facturado, efectivo remisión).
+* Formas de pago (cantidad de ventas por transferencia y efectivo).
+* Total ventas por vendedor.
+
+**Quién puede ingresar a VENTAS POR VENDEDOR?**
+* Cajero (con restricción, no puede ver total de ventas por vendedor).
+* Super admin
 
 
 Lista de funciones y características que debe tener la aplicación (por ejemplo, login, dashboard, CRUD, etc.).
