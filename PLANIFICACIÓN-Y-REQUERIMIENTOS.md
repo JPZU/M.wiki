@@ -90,9 +90,9 @@ _Se realizan dos ventanas, una para préstamos realizados a otros puntos y otra 
 * Total de ventas (suma VENTAS SIIGO + VENTAS REMISIÓN).
 
 * Ventas por medio de pago
-* Ingresos _(verificar con Juan Pablo)_
-* Egresos _(verificar con Juan Pablo)_
-* Total pago proveedores _(verificar con Juan Pablo)_
+* Ingresos 
+* Egresos 
+* Total pago proveedores 
 
 
 **Quién puede ingresar a CIERRE MES?**
